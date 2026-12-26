@@ -43,6 +43,7 @@ Saya adalah **IoT Enthusiast** dan **Software Developer** yang bersemangat mengh
 | :--- | :--- | :--- |
 | [**IslamicTool**](https://github.com/Andrisetianabrata/IslamicTool) | Library Arduino/ESP32/ESP8266: konversi tanggal Gregorian–Hijri (aritmetika & Umm al-Qura), kalender Jawa, dan waktu adhan | `C++` `Arduino` `ESP32` |
 | [**Volta IoT**](https://github.com/Andrisetianabrata/volta-IoT) | Platform manajemen perangkat IoT | `IoT` `MQTT` |
+| **Hermes Chat CS** | Tim CS AI toko elektronik Sarana Gemilang (GEMA) di atas Hermes — chat SSE, dashboard, tiket order, MCP & WhatsApp | `TypeScript` `Next.js` `PostgreSQL` `Meilisearch` |
 | **Volta Store** | Digital storefront & gaming top-up | `Laravel` `React` `Payment Gateway` |
 | **Volta Blog** | Personal knowledge base | `Web` |
 | [**ESP32-S3-PCB**](https://github.com/Andrisetianabrata/ESP32-S3-PCB) | Desain PCB untuk ESP32-S3 | `Hardware` `ESP32-S3` |
